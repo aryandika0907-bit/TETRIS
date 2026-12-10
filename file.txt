@@ -1,0 +1,4 @@
+peringkat|nama pemain|skor
+1|wisnu|455
+2|wisnu|333
+3|wisnu|194
